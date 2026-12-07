@@ -60,6 +60,7 @@ BRICK = {
         },
         {
             "slug": "lesion_imaging_id",
+            "images": {"Lipid-rich cortical adenoma": "pic_img/fig-endo-28-03.jpg", "Adrenal myelolipoma": "pic_img/fig-endo-28-05.jpg", "Benign adrenal cyst": "pic_img/fig-endo-28-06.jpg", "Adrenocortical carcinoma": "pic_img/fig-endo-28-08.jpg", "Pheochromocytoma": "pic_img/fig-endo-22-11.jpg"},
             "title": "Naming the Adrenal Lesion from Its Imaging",
             "subtitle": "Match each adrenal lesion to its characteristic imaging finding, its typical patient or origin, and what it means for management",
             "categories": ["Characteristic imaging finding", "Typical patient or origin", "Management implication"],

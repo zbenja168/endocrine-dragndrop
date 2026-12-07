@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "t1dm_vs_t2dm_labs",
+            "images": {"Type 1 diabetes mellitus": "pic_img/fig-endo-24-03.jpg"},
             "title": "Type 1 versus Type 2 at the Bedside and in the Lab",
             "subtitle": "Sort each feature into the type of diabetes it characterizes",
             "categories": ["C-peptide", "Islet autoantibodies", "Nature of the insulin defect", "Risk of ketoacidosis", "Typical body habitus", "Tempo of symptom onset"],

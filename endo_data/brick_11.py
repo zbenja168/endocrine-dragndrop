@@ -62,6 +62,7 @@ BRICK = {
         },
         {
             "slug": "chronic_coma_congenital",
+            "images": {"Myxedema coma": "pic_img/fig-endo-11-05.jpg"},
             "title": "Chronic Hypothyroidism, Myxedema Coma, and Congenital Hypothyroidism",
             "subtitle": "Sort each clinical descriptor under the form of hypothyroidism it fits",
             "categories": ["Who presents this way", "Hallmark findings", "Laboratory clue", "Typical trigger or timing", "Management priority"],
@@ -91,6 +92,7 @@ BRICK = {
         },
         {
             "slug": "thyroid_lookalikes",
+            "images": {"Hashimoto thyroiditis": "pic_img/fig-endo-11-03.jpg", "Papillary thyroid carcinoma": "pic_img/fig-endo-13-03.jpg", "Medullary thyroid carcinoma": "pic_img/fig-endo-15-07.jpg"},
             "title": "Thyroid Disorders That Mimic Hashimoto Thyroiditis",
             "subtitle": "Match each thyroid disorder to its underlying process, biopsy finding, and bedside clue",
             "categories": ["Underlying process", "Biopsy or histologic finding", "Bedside clue"],

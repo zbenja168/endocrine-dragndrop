@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "ai_localization",
+            "images": {"Primary (Addison disease)": "pic_img/fig-endo-20-04.jpg"},
             "title": "Where Is the Cortisol Deficiency?",
             "subtitle": "Sort each feature under the level of HPA-axis failure it points to",
             "categories": ["Level of the defect", "Plasma ACTH", "Aldosterone and renin", "Serum potassium", "Skin findings", "Usual cause"],

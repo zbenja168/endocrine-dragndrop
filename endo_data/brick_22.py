@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "ppgl_tumor_types",
+            "images": {"Pheochromocytoma": "pic_img/fig-endo-15-09.jpg"},
             "title": "Pheochromocytoma vs Sympathetic vs Parasympathetic Paraganglioma",
             "subtitle": "Sort each feature under the neural crest-derived tumor it describes",
             "categories": ["Site of origin", "Secretory phenotype", "Usual presentation", "Typical biochemical clue", "Imaging emphasis"],

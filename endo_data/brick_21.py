@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "adrenal_zones",
+            "images": {"Zona glomerulosa": "pic_img/fig-endo-05-11.jpg", "Zona fasciculata": "pic_img/fig-endo-05-11-b.jpg", "Zona reticularis": "pic_img/fig-endo-05-11-c.jpg", "Adrenal medulla": "pic_img/fig-endo-05-12.jpg"},
             "title": "Zones of the Adrenal Gland",
             "subtitle": "Match each adrenal layer to its dominant product, its main regulator, and a defining feature",
             "categories": ["Dominant product", "Main regulatory input", "Defining feature"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "t1d_vs_t2d",
+            "images": {"Type 1 diabetes mellitus": "pic_img/fig-endo-24-03.jpg"},
             "title": "Type 1 vs Type 2 Diabetes",
             "subtitle": "Sort each clinical or laboratory feature into the type of diabetes it points toward",
             "categories": ["Tempo of onset", "Body habitus", "C-peptide level", "Islet autoantibodies", "Characteristic acute crisis", "Skin and exam clues"],
@@ -89,6 +90,7 @@ BRICK = {
         },
         {
             "slug": "presentation_clues",
+            "images": {"Acanthosis nigricans": "pic_img/fig-endo-25-01.jpg"},
             "title": "Clues at Presentation",
             "subtitle": "Match each finding to where it shows up, its mechanism, and the clinical message it carries",
             "categories": ["Where it shows up", "Mechanism", "Clinical message"],

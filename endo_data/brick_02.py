@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "classical_glands",
+            "images": {"Parathyroid glands": "pic_img/fig-endo-19-03.jpg", "Adrenal gland": "pic_img/fig-endo-02-14.jpg", "Endocrine pancreas": "pic_img/fig-endo-02-16.jpg"},
             "title": "The Classical Endocrine Glands",
             "subtitle": "Match each gland to its location, its structural organization, and its principal hormones",
             "categories": ["Location", "Structural organization", "Principal hormones"],
@@ -94,6 +95,7 @@ BRICK = {
         },
         {
             "slug": "endocrine_vascular_supply",
+            "images": {"Parathyroid glands": "pic_img/fig-endo-19-03.jpg", "Adrenal glands": "pic_img/fig-endo-02-14.jpg"},
             "title": "Blood Supply of the Endocrine Glands",
             "subtitle": "Match each gland to its arterial supply, its venous drainage, and its vascular pearl",
             "categories": ["Arterial supply", "Venous drainage", "Vascular pearl"],

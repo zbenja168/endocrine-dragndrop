@@ -74,6 +74,7 @@ BRICK = {
         },
         {
             "slug": "bone_and_hypercalcemia_complications",
+            "images": {"Osteitis fibrosa cystica": "pic_img/fig-endo-18-04.jpg"},
             "title": "Complications of Chronic PTH Excess",
             "subtitle": "Match each complication to the setting it appears in, its mechanism, and its hallmark finding",
             "categories": ["Setting in which it appears", "Underlying mechanism", "Hallmark finding"],

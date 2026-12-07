@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "causes_of_hypopituitarism",
+            "images": {"Pituitary adenoma": "pic_img/fig-endo-09-01.jpg", "Empty sella syndrome": "pic_img/fig-endo-09-02.jpg"},
             "title": "Causes of Hypopituitarism",
             "subtitle": "Match each cause to how it damages the pituitary, its classic clinical clue, and a distinguishing detail",
             "categories": ["How it damages the pituitary", "Classic clinical clue", "Distinguishing detail"],
@@ -80,6 +81,7 @@ BRICK = {
         },
         {
             "slug": "sheehan_apoplexy_empty_sella",
+            "images": {"Empty sella syndrome": "pic_img/fig-endo-09-02.jpg"},
             "title": "Sheehan vs Apoplexy vs Empty Sella",
             "subtitle": "Sort each feature under the sellar syndrome it belongs to",
             "categories": ["Underlying event", "Tempo of onset", "Hallmark presentation", "Pituitary hormone levels", "Initial management"],

@@ -40,6 +40,7 @@ BRICK = {
         },
         {
             "slug": "biochemical_localization",
+            "images": {"Pituitary adenoma": "pic_img/fig-endo-08-02.jpg", "Medullary thyroid carcinoma": "pic_img/fig-endo-15-07.jpg", "Pheochromocytoma": "pic_img/fig-endo-15-09.jpg"},
             "title": "Localizing MEN-Associated Tumors",
             "subtitle": "Match each MEN-associated tumor to its cell of origin, biochemical clue, and clinical presentation",
             "categories": ["Cell or tissue of origin", "Biochemical clue", "Classic clinical finding"],
@@ -106,6 +107,7 @@ BRICK = {
         },
         {
             "slug": "men_tumor_histology",
+            "images": {"Medullary thyroid carcinoma": "pic_img/fig-endo-15-07.jpg", "Pancreatic neuroendocrine tumor in MEN1": "pic_img/fig-endo-15-05.jpg", "Pheochromocytoma": "pic_img/fig-endo-15-09.jpg"},
             "title": "Histology of MEN-Associated Tumors",
             "subtitle": "Match each tumor to its architecture, its immunostain clue, and the grading or behavior point",
             "categories": ["Histologic architecture", "Immunostain clue", "Grading or behavior point"],

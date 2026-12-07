@@ -33,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "mtc_markers",
+            "images": {"Stromal amyloid": "pic_img/fig-endo-15-07.jpg"},
             "title": "Markers and Stains in Medullary Thyroid Carcinoma",
             "subtitle": "Match each marker to what it is, what it shows in this tumor, and how it is used",
             "categories": ["What it is", "What it shows in this tumor", "How it is used clinically"],

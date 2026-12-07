@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "pituitary_cells",
+            "images": {"Acidophils": "pic_img/fig-endo-05-02.jpg", "Basophils": "pic_img/fig-endo-05-02-b.jpg", "Herring bodies": "pic_img/fig-endo-05-04.jpg", "Pituicytes": "pic_img/fig-endo-05-04-b.jpg"},
             "title": "Cells of the Pituitary Gland",
             "subtitle": "Match each pituitary cell or structure to its lobe, its look on H&E, and its job",
             "categories": ["Lobe of the pituitary", "Histologic appearance", "Functional role"],
@@ -37,6 +38,7 @@ BRICK = {
         },
         {
             "slug": "thyroid_parathyroid",
+            "images": {"Colloid": "pic_img/fig-endo-05-06.jpg", "Follicular epithelial cells": "pic_img/fig-endo-05-06-b.jpg", "Parafollicular (C) cells": "pic_img/fig-endo-05-06-c.jpg", "Oxyphil cells": "pic_img/fig-endo-05-07.jpg", "Chief cells": "pic_img/fig-endo-05-07-b.jpg", "Adipose cells": "pic_img/fig-endo-05-07-c.jpg"},
             "title": "Thyroid and Parathyroid on the Slide",
             "subtitle": "Match each element to its gland, its histologic appearance, and what it does",
             "categories": ["Gland", "Histologic appearance", "Function"],
@@ -75,6 +77,7 @@ BRICK = {
         },
         {
             "slug": "adrenal_layers",
+            "images": {"Zona glomerulosa": "pic_img/fig-endo-05-11.jpg", "Zona fasciculata": "pic_img/fig-endo-05-11-b.jpg", "Zona reticularis": "pic_img/fig-endo-05-11-c.jpg", "Adrenal medulla": "pic_img/fig-endo-05-12.jpg"},
             "title": "Layers of the Adrenal Gland (GFR)",
             "subtitle": "Sort each feature under the adrenal layer it belongs to",
             "categories": ["Position in the gland", "Cell arrangement", "Hormones secreted", "What those hormones regulate"],

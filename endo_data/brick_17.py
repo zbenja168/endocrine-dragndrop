@@ -103,6 +103,7 @@ BRICK = {
         },
         {
             "slug": "signature_bone_findings",
+            "images": {"Policeman's night stick femurs": "pic_img/fig-endo-17-02.jpg", "Erlenmeyer flask deformity": "pic_img/fig-endo-17-03.jpg"},
             "title": "Signature Findings in Endocrine Bone Disease",
             "subtitle": "Match each buzzword finding to where it is found, its disease, and its mechanism",
             "categories": ["Where it is found", "Disease it points to", "Mechanism behind it"],

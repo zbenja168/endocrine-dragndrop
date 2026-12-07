@@ -66,6 +66,7 @@ BRICK = {
         },
         {
             "slug": "thyroid_descent",
+            "images": {"Thyroglossal duct cyst": "pic_img/fig-endo-03-04.jpg"},
             "title": "The Path of Thyroid Descent",
             "subtitle": "Match each structure along the thyroid's migration route to what it is, where it lies, and why it matters",
             "categories": ["What it is", "Where it lies", "Why it matters"],
@@ -104,6 +105,7 @@ BRICK = {
         },
         {
             "slug": "developmental_anomalies",
+            "images": {"Thyroglossal duct cyst": "pic_img/fig-endo-03-04.jpg", "DiGeorge syndrome": "pic_img/fig-endo-impic-018.jpg"},
             "title": "When Endocrine Development Goes Wrong",
             "subtitle": "Match each anomaly to the developmental error behind it, the structure involved, and how it presents",
             "categories": ["Developmental error", "Structure involved", "Clinical presentation"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "ptc_vs_ftc",
+            "images": {"Papillary thyroid carcinoma": "pic_img/fig-endo-13-03.jpg"},
             "title": "Papillary vs Follicular Thyroid Carcinoma",
             "subtitle": "Sort each feature under the differentiated thyroid cancer it describes",
             "categories": ["How common", "Diagnostic clue", "Value of fine-needle aspiration", "Route of spread", "Typical metastatic site", "Molecular pattern"],
@@ -28,6 +29,7 @@ BRICK = {
         },
         {
             "slug": "histology_clues",
+            "images": {"Psammoma bodies": "pic_img/fig-endo-13-03.jpg", "Intranuclear pseudoinclusions": "pic_img/fig-endo-13-03-b.jpg"},
             "title": "Microscopic Clues in Differentiated Thyroid Cancer",
             "subtitle": "Match each microscopic finding to what it looks like, what it establishes, and its pitfall",
             "categories": ["Microscopic appearance", "Diagnostic significance", "Pitfall to avoid"],

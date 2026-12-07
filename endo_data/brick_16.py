@@ -88,6 +88,7 @@ BRICK = {
         },
         {
             "slug": "thyroid_cancer_patterns",
+            "images": {"Papillary thyroid carcinoma": "pic_img/fig-endo-13-03.jpg", "Medullary thyroid carcinoma": "pic_img/fig-endo-15-07.jpg"},
             "title": "How the Thyroid Cancers Announce Themselves",
             "subtitle": "Match each thyroid cancer to its defining feature, its behavior, and the clue that points to it",
             "categories": ["Cell of origin or defining feature", "Characteristic spread or behavior", "Clue that points to it"],

@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "npdr_vs_pdr",
+            "images": {"Non-proliferative (NPDR)": "pic_img/fig-endo-30-04.jpg", "Proliferative (PDR)": "pic_img/fig-endo-30-05.jpg"},
             "title": "Non-Proliferative vs Proliferative Retinopathy",
             "subtitle": "Sort each feature into the stage of diabetic retinopathy it belongs to",
             "categories": ["Defining vascular change", "Fundoscopic findings", "Earliest or defining lesion", "Key mediator", "How vision is lost", "Targeted management"],
@@ -66,6 +67,7 @@ BRICK = {
         },
         {
             "slug": "neuropathy_syndromes",
+            "images": {"Charcot foot": "pic_img/fig-endo-30-07.jpg"},
             "title": "Syndromes of Diabetic Neuropathy",
             "subtitle": "Match each neuropathic complication to how it presents, why it happens, and how it is managed",
             "categories": ["Clinical presentation", "Mechanism", "Management"],

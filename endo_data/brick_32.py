@@ -103,6 +103,7 @@ BRICK = {
         },
         {
             "slug": "sleeve_vs_rygb",
+            "images": {"Sleeve gastrectomy": "pic_img/fig-endo-32-03.jpg", "Roux-en-Y gastric bypass": "pic_img/fig-endo-32-03-b.jpg"},
             "title": "Sleeve Gastrectomy vs Roux-en-Y Bypass",
             "subtitle": "Sort each feature under the correct bariatric procedure",
             "categories": ["Anatomic change", "Primary mechanism", "Key gut hormone effect", "Micronutrient deficiency risk"],
